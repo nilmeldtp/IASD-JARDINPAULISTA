@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 0,
+  "updatedAt": 1798853770596,
   "photos": [
     {
       "id": "illus-1",
@@ -25,6 +25,12 @@
       "src": "imagens/illus-4.webp",
       "caption": "Louvor e adoração",
       "illustrative": true
+    },
+    {
+      "id": "id-mydr2tdc-ofwpid",
+      "src": "imagens/id-mydr2tdc-ofwpid.jpg",
+      "caption": "Bom dia e um feliz sabado",
+      "illustrative": false
     }
   ],
   "posts": [],
