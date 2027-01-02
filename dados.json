@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updatedAt": 0,
+  "photos": [
+    {
+      "id": "illus-1",
+      "src": "imagens/illus-1.webp",
+      "caption": "Novo amanhecer",
+      "illustrative": true
+    },
+    {
+      "id": "illus-2",
+      "src": "imagens/illus-2.webp",
+      "caption": "A Palavra de Deus",
+      "illustrative": true
+    },
+    {
+      "id": "illus-3",
+      "src": "imagens/illus-3.webp",
+      "caption": "Momento de oração",
+      "illustrative": true
+    },
+    {
+      "id": "illus-4",
+      "src": "imagens/illus-4.webp",
+      "caption": "Louvor e adoração",
+      "illustrative": true
+    }
+  ],
+  "posts": [],
+  "settings": {
+    "welcome": "Seja bem-vindo à nossa comunidade de fé. Aqui você encontra fotos, informativos e os momentos especiais da nossa igreja.",
+    "address": "",
+    "hours": "",
+    "phone": "",
+    "email": "",
+    "social": ""
+  }
+}
